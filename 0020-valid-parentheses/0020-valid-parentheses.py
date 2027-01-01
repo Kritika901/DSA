@@ -1,13 +1,20 @@
 class Solution(object):
     def isValid(self, s):
-        stack=[]
-        pairs={')':'(',
-        '}':'{',
-        ']':'['}
-        for ch in s:
-            if ch in '([{':
-                stack.append(ch)
+        n=len(s)
+        if n%2==1:
+            return False
+        st=[]
+        for ch in list(s):
+            if ch=='(' or ch=='{' or ch=='[':
+                st.append(ch)
             else:
-                if not stack or stack.pop()!=pairs[ch]:
+                if len(st)==0:
                     return False
-        return len(stack)==0
+                top=st.pop()
+                if ch==')' and top!='(':
+                    return False
+                elif ch=='}' and top!='{':
+                    return False
+                elif ch==']' and top!='[':
+                    return False
+        return len(st)==0
