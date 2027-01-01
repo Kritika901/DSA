@@ -55,6 +55,7 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kritika901/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Kritika901/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Kritika901/DSA/tree/master/0020-valid-parentheses) |
+| [0844-backspace-string-compare](https://github.com/Kritika901/DSA/tree/master/0844-backspace-string-compare) |
 ## Sliding Window
 |  |
 | ------- |
@@ -72,6 +73,7 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kritika901/DSA/tree/master/0020-valid-parentheses) |
 | [0232-implement-queue-using-stacks](https://github.com/Kritika901/DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0844-backspace-string-compare](https://github.com/Kritika901/DSA/tree/master/0844-backspace-string-compare) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -112,6 +114,7 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Kritika901/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Kritika901/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Kritika901/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0844-backspace-string-compare](https://github.com/Kritika901/DSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Kritika901/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/Kritika901/DSA/tree/master/0905-sort-array-by-parity) |
 ## Linked List
@@ -156,4 +159,8 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kritika901/DSA/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Kritika901/DSA/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
