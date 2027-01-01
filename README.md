@@ -152,4 +152,8 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Kritika901/DSA/tree/master/0232-implement-queue-using-stacks) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Kritika901/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
